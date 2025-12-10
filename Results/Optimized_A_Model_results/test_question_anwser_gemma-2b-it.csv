@@ -1,0 +1,2 @@
+timestamp,model,n,avg_precision,avg_recall,avg_f1,missing_questions
+2025-09-10 06:48:39,test_question_anwser_gemma-2b-it,30,0.8008617043495179,0.7852729201316834,0.7929497400919596,0

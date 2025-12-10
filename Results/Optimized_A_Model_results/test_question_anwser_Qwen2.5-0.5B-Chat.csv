@@ -1,0 +1,2 @@
+timestamp,model,n,avg_precision,avg_recall,avg_f1,missing_questions
+2025-09-10 06:56:09,test_question_anwser_Qwen2.5-0.5B-Chat,30,0.7860407988230388,0.7668229977289835,0.776287168264389,0

@@ -1,0 +1,2 @@
+timestamp,model,n,avg_precision,avg_recall,avg_f1,missing_questions
+2025-12-09 11:25:20,test_question_anwser_Llama-3.2-3B-Instruct-bnb-4bit,30,0.7978527923425038,0.7896189490954081,0.7936934928099314,0

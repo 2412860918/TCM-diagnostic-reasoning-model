@@ -1,0 +1,2 @@
+timestamp,model,n,avg_precision,avg_recall,avg_f1,missing_questions
+2025-09-10 06:50:08,test_question_anwser_Mistral-7B-Instruct-v0.2,30,0.8450514535109203,0.8411109169324239,0.8430503527323405,0

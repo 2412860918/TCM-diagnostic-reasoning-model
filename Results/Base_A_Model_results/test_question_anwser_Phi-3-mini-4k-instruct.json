@@ -1,0 +1,2 @@
+timestamp,model,n,avg_precision,avg_recall,avg_f1,missing_questions
+2025-12-09 10:29:38,test_question_anwser_Phi-3-mini-4k-instruct,30,0.7925487995147705,0.7776755054791769,0.7845719675223033,0
