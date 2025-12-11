@@ -91,14 +91,14 @@ pip install -r requirements.txt
 cd Train_medical_llm
 ```
 
-按你的实际入口脚本运行（示例）：
+运行训练模型代码：
 
 ```bash
-python train_grpo_lora.py   
+python train_medical_llm_your_base_model.py   
 ```
 
-> 请将 `train_grpo_lora.py` 与数据文件名替换为你目录中的真实脚本/文件。  
-> 若 8 个模型分别对应不同脚本，也可以在此处列一个“模型→脚本→输出目录”的对应表。
+> 如果你需要训练自己的基座模型，你可以修改代码的模型和文件名。  
+> 如果你有很多个模型分别对应不同脚本，也可以在此处列一个“模型→脚本→输出目录”的对应表。
 
 ---
 
@@ -113,9 +113,9 @@ cd ../Evaluate_model_answer
 ### 7.1 自动化评估（示例）
 
 ```bash
-python evaluate_auto_metrics.py   --pred_path ../Results/Qwen2.5-14B-GRPO-LoRA/predictions.json   --gold_path ../Dataset_example/test.json   --save_dir  ../Results/Qwen2.5-14B-GRPO-LoRA
+python evaluate_auto_metrics.py  
 ```
-
+>如果需要将你训练后模型的输出进行评估，请将模型输出整理在一起并将代码评估文件路径改成模型输出的文件路径
 ### 7.2 LLM-as-a-Judge 评估（示例）
 
 ```bash
