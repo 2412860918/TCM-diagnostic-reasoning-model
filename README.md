@@ -83,7 +83,7 @@ pip install -r requirements.txt
 ...
 ```
 
-训练/评测脚本中将 `model_name_or_path` 指向本地路径即可。
+> 训练/评测脚本中将 `model_name_or_path` 指向本地路径即可。
 
 ---
 
