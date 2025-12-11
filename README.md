@@ -128,8 +128,7 @@ python LLM_as_a_Judge.py --input 输入文件.json --model 模型名字 --out_pr
 
 `Results/` 中保存：
 - 基座模型结果
-- GRPO + LoRA 训练后结果
-- 自动化评估输出
+- GRPO +多维奖励函数+ LoRA 训练后结果
 - 大模型评估输出
 - 消融/对比图表（如有）
 
