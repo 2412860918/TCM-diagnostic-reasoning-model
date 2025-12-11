@@ -34,7 +34,7 @@
 - 训练用结构化样本（Question–COT–Response）
 - 测试/对比用问题集样本（保证 8 模型比较时输入一致）
 
--本研究从《卫生室的经方故事》医案集中完成数据收集，随后依次经过信息脱敏、术语规范化、剂量换算、数据结构化以及质控与去重等步骤完成数据处理，最终采用分层抽样将规范化后的 655 条病例按 8∶1∶1 划分为训练集、验证集和测试集。
+> 本研究从《卫生室的经方故事》医案集中完成数据收集，随后依次经过信息脱敏、术语规范化、剂量换算、数据结构化以及质控与去重等步骤完成数据处理，最终采用分层抽样将规范化后的 655 条病例按 8∶1∶1 划分为训练集、验证集和测试集。
 
 ---
 
@@ -94,7 +94,7 @@ cd Train_medical_llm
 按你的实际入口脚本运行（示例）：
 
 ```bash
-python train_grpo_lora.py   --model_name_or_path /path/to/local_models/Qwen2.5-14B-Instruct   --train_file ../Dataset_example/train.json   --val_file   ../Dataset_example/val.json   --output_dir ../Results/Qwen2.5-14B-GRPO-LoRA
+python train_grpo_lora.py   
 ```
 
 > 请将 `train_grpo_lora.py` 与数据文件名替换为你目录中的真实脚本/文件。  
