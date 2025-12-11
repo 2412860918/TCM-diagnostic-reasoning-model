@@ -130,34 +130,24 @@ python LLM_as_a_Judge.py --input 输入文件.json --model 模型名字 --out_pr
 - 基座模型结果
 - GRPO +多维奖励函数+ LoRA 训练后结果
 - 大模型评估输出
-- 消融/对比图表（如有）
-
-建议你固定常用文件名，方便论文引用与审稿复核，例如：
-- `predictions.json`
-- `auto_metrics.json`
-- `judge_scores.json`
-- `ablation_*.json`
-- `*.png`
-
 ---
 
 ## 9. Gradio UI
 
 `gradio_UI/` 提供一个对话式推理链展示界面，支持：
 - “Reasoning → Answer” 两段式输出
-- 温度、Top-p、Max tokens、重复惩罚等参数可调
+- 温度、Top-p、Max tokens等参数可调
 - 用于论文系统展示与案例可视化
 
 运行方式：
 
 ```bash
-cd ../gradio_UI
-python app.py
+python gradio_UI.py
 ```
 
 ---
 
-## 10. UI 截图（可选）
+## 10. UI 截图
 
 将你的截图放入仓库，例如：
 
@@ -168,17 +158,11 @@ gradio_UI/assets/ui_demo.png
 然后在此处引用：
 
 ```md
-![TCM Reasoning Chat UI](gradio_UI/assets/ui_demo.png)
+<img width="2560" height="1390" alt="UI_1" src="https://github.com/user-attachments/assets/e11c1169-4fc8-44d5-90bd-54826d0ad76b" />
+
 ```
 
 ---
 
-## 11. 复现建议
-
-- 固定随机种子
-- 记录关键超参（batch size、lr、max_len、num_generations、reward weights 等）
-- 保持 8 模型对比时的提示模板与解码口径一致
-
----
 
 
