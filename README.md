@@ -152,14 +152,13 @@ python gradio_UI.py
 将你的截图放入仓库，例如：
 
 ```text
-gradio_UI/assets/ui_demo.png
+
 ```
 
 然后在此处引用：
 
 ```md
-<img width="2560" height="1390" alt="UI_1" src="https://github.com/user-attachments/assets/e11c1169-4fc8-44d5-90bd-54826d0ad76b" />
-
+![UI界面1](UI_1.png)
 ```
 
 ---
