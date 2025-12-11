@@ -158,7 +158,8 @@ python gradio_UI.py
 然后在此处引用：
 
 ```md
-![UI界面1](UI_1.png)
+![推理链展示界面](UI_1.png)
+![推理链展示界面](UI_2.png)
 ```
 
 ---
