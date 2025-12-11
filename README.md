@@ -119,9 +119,9 @@ python evaluate_auto_metrics.py
 ### 7.2 LLM-as-a-Judge 评估（示例）
 
 ```bash
-python llm_judge.py   --pred_path ../Results/Qwen2.5-14B-GRPO-LoRA/predictions.json   --save_path ../Results/Qwen2.5-14B-GRPO-LoRA/judge_scores.json
+python LLM_as_a_Judge.py --input 输入文件.json --model 模型名字 --out_prefix 输出前缀
 ```
-
+>请在代码中添加你需要用的大模型，以及它的url
 ---
 
 ## 8. 结果说明
