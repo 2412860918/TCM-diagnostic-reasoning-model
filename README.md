@@ -1,7 +1,7 @@
-# 基于强化学习的中医辨证论治推理链生成（GRPO+多维奖励函数 + LoRA）
+# Generating Interpretable Clinical Reasoning Chains in TCM via Group Relative Policy Optimization and Multi-Dimensional Rewards
 
-本项目为论文《基于强化学习的中医辨证论治推理链生成研究》的实验复现与工程化实现。  
-目标是让大语言模型在中医医案场景中**稳定生成结构化、可解释、可评估**的推理链与处方建议。
+This project reproduces and engineers the experiments of the paper “Generating Interpretable Clinical Reasoning Chains in TCM via Group Relative Policy Optimization and Multi-Dimensional Rewards.”
+Its goal is to enable large language models to **consistently generate structured, interpretable, and evaluable** reasoning chains and prescription recommendations in real TCM clinical-case scenarios.
 
 项目核心思路：
 - 将医案整理为 **Question–COT–Response** 三元组作为大模型的训练单元。
