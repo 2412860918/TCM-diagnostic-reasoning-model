@@ -3,14 +3,14 @@
 This project reproduces and engineers the experiments of the paper “Generating Interpretable Clinical Reasoning Chains in TCM via Group Relative Policy Optimization and Multi-Dimensional Rewards.”
 Its goal is to enable large language models to **consistently generate structured, interpretable, and evaluable** reasoning chains and prescription recommendations in real TCM clinical-case scenarios.
 
-项目核心思路：
-- 将医案整理为 **Question–COT–Response** 三元组作为大模型的训练单元。
-- 训练时以 **Question** 作为条件输入，通过**多维奖励**对模型输出进行约束与优化。
-- 使用 **LoRA** 进行参数高效微调，并采用 **GRPO** 强化学习方法提升：
-  - 处方一致性
-  - 语义一致性
-  - 语言可读性
-  - 结构规范性
+The core idea of the project is as follows:
+- Clinical cases are reformatted into **Question–COT–Response** triplets, which serve as the fundamental training units for the model.
+- During training, **Question** is provided as the conditional input, and the model’s output is constrained and optimized through**multi-dimensional rewards**.
+- Parameter-efficient tuning is performed using **LoRA** , while **GRPO** reinforcement learning is employed to enhance:
+  - Prescription consistency
+  - Semantic coherence
+  - Linguistic readability
+  - Structural compliance
 
 ---
 
