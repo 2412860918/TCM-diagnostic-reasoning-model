@@ -7,10 +7,10 @@
 - 将医案整理为 **Question–COT–Response** 三元组。
 - 训练时以 **Question** 作为条件输入，通过**多维奖励**对模型输出进行约束与优化。
 - 使用 **LoRA** 进行参数高效微调，并采用 **GRPO** 强化学习方法提升：
-  - 结构合规性
+  - 处方一致性
   - 语义一致性
   - 语言可读性
-  - 处方/方证一致性
+  - 结构规范性
 
 ---
 
@@ -18,17 +18,21 @@
 
 ```text
 .
+├── Ablation_study_code/      # 消融实验代码及结果
 ├── Dataset_example/          # 训练数据 + 测试问题（样例）
 ├── Train_medical_llm/        # 8 个模型训练代码（GRPO +多维奖励函数+ LoRA）
 ├── Evaluate_model_answer/    # 自动化评估 + LLM-as-a-Judge 脚本
 ├── Results/                  # 基座模型 & 训练后模型所有实验结果
-├── gradio_UI/                # Gradio 推理链对话界面
+└── gradio_UI                 # Gradio 推理链对话界面
+└── requirements.txt          # 依赖列表
+└── UI_1.png                  # 前端界面（主要展示推理）
+└── UI_1.png                  # 前端界面（主要展示答案）
 └── requirements.txt          # 依赖列表
 ```
 
 ---
 
-## 2. 数据说明（简述）
+## 2. 数据说明
 
 `Dataset_example/` 中包含：
 - 训练用结构化样本（Question–COT–Response）
