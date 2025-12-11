@@ -68,7 +68,7 @@ pip install -r requirements.txt
 
 ## 5. 本地模型准备（HuggingFace → Local）
 
-你训练的基座模型均从 HuggingFace 下载到本地使用。  
+本研究训练的基座模型均从 HuggingFace 下载到本地使用。  
 请准备本地模型目录，例如：
 
 ```text
