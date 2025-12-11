@@ -129,20 +129,20 @@ python LLM_as_a_Judge.py --input 输入文件.json --model 模型名字 --out_pr
 
 ## 8. Result Description
 
-`Results/` 中保存：
-- 基座模型结果
-- GRPO +多维奖励函数+ LoRA 训练后结果
-- 大模型评估输出
+The `Results/` directory stores:
+- Outputs of all base models
+- Outputs of models trained with GRPO + multi-dimensional rewards + LoRA
+- Evaluation results from LLM-as-a-Judge
 ---
 
 ## 9. Gradio UI
 
-`gradio_UI/` 提供一个对话式推理链展示界面，支持：
-- “Reasoning → Answer” 两段式输出
-- 温度、Top-p、Max tokens等参数可调
-- 用于论文系统展示与案例可视化
+The `gradio_UI/` folder provides an interactive interface for visualizing reasoning chains, supporting:
+- Two-stage outputs:"Reasoning → Answer" 
+- Adjustable decoding parameters such as temperature, top-p, and max tokens
+- A demonstration-friendly interface for system presentation and case visualization
 
-运行方式：
+Run the UI with:
 
 ```bash
 python gradio_UI.py
@@ -150,11 +150,11 @@ python gradio_UI.py
 
 ---
 
-## 10. UI 截图
+## 10. UI Screenshots
 
 
-![推理链展示界面](UI_1.png)
-![推理链展示界面](UI_2.png)
+![Reasoning Interface](UI_1.png)
+![Answer Interface](UI_2.png)
 
 
 ---
