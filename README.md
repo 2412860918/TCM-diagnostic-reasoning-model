@@ -18,16 +18,16 @@ The core idea of the project is as follows:
 
 ```text
 .
-├── Ablation_study_code/      # 消融实验代码及结果
-├── Dataset_example/          # 训练数据 + 测试问题（样例）
-├── Train_medical_llm/        # 8 个模型训练代码（GRPO +多维奖励函数+ LoRA）
-├── Evaluate_model_answer/    # 自动化评估 + LLM-as-a-Judge 脚本
-├── Results/                  # 基座模型 & 训练后模型所有实验结果
-└── gradio_UI                 # Gradio 推理链对话界面
-└── requirements.txt          # 依赖列表
+├── Ablation_study_code/      # Code and results for the ablation experiments 
+├── Dataset_example/          # Training samples and test questions (examples)
+├── Train_medical_llm/        # Training scripts for 8 models (GRPO + multi-dimensional rewards + LoRA) 
+├── Evaluate_model_answer/    # Automated evaluation scripts + LLM-as-a-Judge
+├── Results/                  # Experimental results of base models and fine-tuned models
+└── gradio_UI                 # Gradio interface for reasoning-chain generation 
+└── requirements.txt          # Dependency list 
 └── UI_1.png                  # 前端界面（主要展示推理）
 └── UI_1.png                  # 前端界面（主要展示答案）
-└── requirements.txt          # 依赖列表
+└── requirements.txt          # Dependency list 
 ```
 
 ---
