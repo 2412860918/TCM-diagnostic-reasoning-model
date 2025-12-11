@@ -14,7 +14,7 @@ The core idea of the project is as follows:
 
 ---
 
-## 1. 目录结构
+## 1. Directory Structure
 
 ```text
 .
@@ -23,46 +23,45 @@ The core idea of the project is as follows:
 ├── Train_medical_llm/        # Training scripts for 8 models (GRPO + multi-dimensional rewards + LoRA) 
 ├── Evaluate_model_answer/    # Automated evaluation scripts + LLM-as-a-Judge
 ├── Results/                  # Experimental results of base models and fine-tuned models
-└── gradio_UI                 # Gradio interface for reasoning-chain generation 
-└── requirements.txt          # Dependency list 
-└── UI_1.png                  # 前端界面（主要展示推理）
-└── UI_1.png                  # 前端界面（主要展示答案）
+└── gradio_UI                 # Gradio interface for reasoning-chain generation  
+└── UI_1.png                  # Front-end interface (reasoning view) 
+└── UI_1.png                  # Front-end interface (final answer view) 
 └── requirements.txt          # Dependency list 
 ```
 
 ---
 
-## 2. 数据说明
+## 2. Data Description
 
-`Dataset_example/` 中包含：
-- 训练用结构化样本（Question–COT–Response）
-- 测试/对比用问题集样本（保证 8 模型比较时输入一致）
+`Dataset_example/` contains:
+- Structured training samples in the Question–COT–Response format
+- Test and comparison question sets used to ensure consistent inputs across the eight models
 
-> 本研究从《卫生室的经方故事》医案集中完成数据收集，随后依次经过信息脱敏、术语规范化、剂量换算、数据结构化以及质控与去重等步骤完成数据处理，最终采用分层抽样将规范化后的 655 条病例按 8∶1∶1 划分为训练集、验证集和测试集。
-
----
-
-## 3. 模型与训练概览
-
-`Train_medical_llm/` 提供 8 个基座模型的训练脚本。  
-为保证公平对比，建议保持：
-- 相同数据划分
-- 相同提示模板
-- 相同解码参数范围
-- 相同 LoRA/GRPO 关键超参口径
+> The dataset was constructed from the clinical case collection The Stories of Classical Prescriptions in a Clinic. After data acquisition, all records underwent de-identification, terminology normalization, dosage standardization, structural conversion, quality control, and deduplication. The finalized dataset of 655 normalized cases was then split via stratified sampling into training, validation, and test sets with an 8∶1∶1 ratio.
 
 ---
 
-## 4. 环境准备
+## 3. Model and Training Overview
 
-### 4.1 创建 Conda 环境
+`Train_medical_llm/` provides training scripts for all eight base models.
+To ensure fair comparison across models, it is recommended to keep:
+- Identical data splits
+- A unified prompting template
+- A consistent decoding parameter range
+- Aligned LoRA/GRPO hyperparameter settings
+
+---
+
+## 4. Environment Setup
+
+### 4.1 Create a Conda Environment
 
 ```bash
 conda create -n tcm-grpo python=3.10 -y
 conda activate tcm-grpo
 ```
 
-### 4.2 安装依赖
+### 4.2 Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -70,10 +69,10 @@ pip install -r requirements.txt
 
 ---
 
-## 5. 本地模型准备（HuggingFace → Local）
+## 5. Local Model Preparation（HuggingFace → Local）
 
-本研究训练的基座模型均从 HuggingFace 下载到本地使用。  
-请准备本地模型目录，例如：
+All base models used in this study were downloaded from HuggingFace and run locally.
+Prepare a local directory for your models, for example:
 
 ```text
 /path/to/local_models/
@@ -83,52 +82,52 @@ pip install -r requirements.txt
 ...
 ```
 
-> 训练/评测脚本中将 `model_name_or_path` 指向本地路径即可。
+> In all training and evaluation scripts, simply set model_name_or_path to the corresponding local path.
 
 ---
 
-## 6. 训练
+## 6. Training
 
-进入训练目录：
+Enter the training directory:
 
 ```bash
 cd Train_medical_llm
 ```
 
-运行训练模型代码：
+Run the training script for the selected model:
 
 ```bash
 python train_medical_llm_your_base_model.py   
 ```
 
-> 如果你需要训练自己的基座模型，你可以修改代码的模型和文件名。  
-> 如果你有很多个模型分别对应不同脚本，也可以在此处列一个“模型→脚本→输出目录”的对应表。
+> If you plan to train a custom base model, simply modify the model name and script filename accordingly.  
+> For multiple models with separate scripts, you may include a “Model → Script → Output Directory” mapping table here for clarity.
 
 ---
 
-## 7. 评测
+## 7. Evaluation
 
-进入评测目录：
+Navigate to the evaluation directory:
 
 ```bash
 cd ../Evaluate_model_answer
 ```
 
-### 7.1 自动化评估（示例）
+### 7.1 Automated Evaluation (Example)
 
 ```bash
 python evaluate_auto_metrics.py  
 ```
->如果需要将你训练后模型的输出进行评估，请将模型输出整理在一起并将代码评估文件路径改成模型输出的文件路径
-### 7.2 LLM-as-a-Judge 评估（示例）
+> To evaluate the outputs of your fine-tuned models, first aggregate the generated results into a single file and update the evaluation script to point to that output path.
+### 7.2 LLM-as-a-Judge Evaluation (Example)
 
 ```bash
 python LLM_as_a_Judge.py --input 输入文件.json --model 模型名字 --out_prefix 输出前缀
 ```
->请在代码中添加你需要用的大模型，以及它的url
+> Add the large model you intend to use in the script, along with its corresponding URL or endpoint.
 ---
 
-## 8. 结果说明
+## 8. Result Description
 
 `Results/` 中保存：
 - 基座模型结果
