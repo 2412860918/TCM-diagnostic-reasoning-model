@@ -1,6 +1,4 @@
-"""
-只优化了奖励函数部分，代码能够运行，训练时间短，正在训练模型
-"""
+
 import os
 import torch
 import re
